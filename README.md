@@ -8,6 +8,7 @@
 |------|------|
 | [auto-review](./.claude/skills/auto-review/SKILL.md) | 自动审查执行计划、危险命令、文件修改范围 |
 | [api-test](./.claude/skills/api-test/SKILL.md) | 自动化测试后端 API 的所有接口 |
+| [reviewing-code-structure](./.claude/skills/reviewing-code-structure/SKILL.md) | 审查项目或特定功能的代码结构，输出结构概览、问题和优化方案 |
 
 ---
 
@@ -89,6 +90,34 @@ claude --permission-mode acceptEdits
 ### 测试范围（示例）
 
 16+ 个 API 端点，包括商品、认购、点餐、活动等模块，验证 HTTP 状态码、JSON 响应结构、字段类型。
+
+---
+
+## reviewing-code-structure — 项目/功能结构审查
+
+审查项目整体架构或特定功能的代码结构，输出结构概览、发现问题和优化方案。**只做审查，不写代码。**
+
+### 安装
+
+将 `.claude/skills/reviewing-code-structure/` 目录放入项目的 `.claude/skills/` 中即可。
+
+### 使用
+
+在 Claude Code 中描述你要审查的功能或项目，Skill 会自动触发。
+
+### 审查范围
+
+- **项目整体架构** — 目录结构、分层方式、模块依赖
+- **特定功能模块** — 搜索功能名定位相关文件，深入分析
+- **支持指定路径** — 可审查任意路径下的项目
+
+### 输出内容
+
+- **结构概览** — 文件树 + 核心文件职责
+- **架构分析** — 模式识别、依赖关系、数据流向
+- **发现问题** — 位置、描述、影响
+- **优化方案** — 每个问题的具体解决建议
+- **风险预警** — 技术债务、维护难点
 
 ---
 
